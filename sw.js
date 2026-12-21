@@ -1,5 +1,5 @@
 // MOH Mixer service worker: makes the app installable and lets it open offline.
-const CACHE = 'moh-mixer-v7';
+const CACHE = 'moh-mixer-v8';
 const CORE = [
   './',
   './index.html',
@@ -9,7 +9,7 @@ const CORE = [
   './icon-maskable-512.png',
   './apple-touch-icon.png',
   './favicon.png',
-  'https://cdnjs.cloudflare.com/ajax/libs/lamejs/1.2.1/lame.min.js'
+  './vendor/lame.min.js'
 ];
 
 self.addEventListener('install', e => {
